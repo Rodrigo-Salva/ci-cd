@@ -1,0 +1,22 @@
+name: 01-Hello
+
+on: #cuando haga un push
+    push: 
+        branches: [main] #en la rama main
+
+
+jobs: # trabajo que hara
+    hello:
+        runs-on: ubuntu-24.04 #ejecutara
+        steps: #pasos que hara
+            - name: Saludar
+              run: echo "Hola desde Github Actions!"
+
+            - name: Ver la fecha
+              run: date
+            
+            - name: Ver archivos disponible
+              run: ls -la
+
+
+
