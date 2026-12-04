@@ -20,3 +20,11 @@ jobs: # trabajo que hara
 
 
 
+    repo-files: # para recuperar los archivos del repositorio
+        runs-on: ubuntu-24.04
+        steps:
+            - name: Descargar codigo del repositorio
+              uses: actions/checkout@v6 # reutilizamos flujos ya existem - este sirve para crear el codigo del repo en el que estamos
+            
+            - name: Ver archivos disponibles
+              run: ls -la
